@@ -23,8 +23,8 @@ keywords:
   - implied volatility
   - uncertainty visualisation
 license: MIT
-version: "5.9"
-date-released: "2026-11-13"
+version: "5.10"
+date-released: "2026-12-11"
 preferred-citation:
   type: article
   authors:

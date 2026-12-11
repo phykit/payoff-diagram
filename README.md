@@ -1,6 +1,6 @@
 # Reproduction package: "One Trade, Twelve Honest Pictures" (Kittson, 2026)
 
-Formerly titled "The Payoff Diagram Is Lying to You"; the standfirst now opens by reversing that phrase. Manuscript v5.9, 13 November 2026. The article was accepted by *Wilmott* for the January 2027 issue; v5.8 (4 November 2026) is the version lodged as final files, and v5.9 corrects six points of fact or wording in it.
+Formerly titled "The Payoff Diagram Is Lying to You"; the standfirst now opens by reversing that phrase. Manuscript v5.10, 11 December 2026. The article was accepted by *Wilmott* for the January 2027 issue; v5.8 (4 November 2026) is the version lodged as final files, v5.9 corrects six points of fact or wording in it, and v5.10 carries the text as corrected at proof on 11 December 2026.
 
 Repository: https://github.com/phykit/payoff-diagram
 
@@ -33,6 +33,15 @@ Please cite the article: Kittson, S. 2027. One Trade, Twelve Honest Pictures: th
 
 ## Licence
 Code: MIT (see `LICENSE`). Manuscript text and figures: copyright the author; reuse by permission.
+
+## Changes in v5.10 (11 December 2026)
+The manuscript text brought into line with the corrections returned to *Wilmott* at proof; no number, figure, table value or caption statistic changed, and `validate.py` still passes against the unchanged `expected_numbers.json`. The proof corrections were otherwise typesetting slips, for which this source was already correct.
+- Section 5: the statement that the ordering of the three columns survives every row of Table 4 was wrong; the mean-reverting row (62%, 32%, 93%) and the physical-drift row (35% against 34%) break the ordering of the low and base columns. The sentence now says that the 45% column leads on both measures in every row and that the order of the other two does not survive those rows; the v5.8 wording on the column weights that follows is shortened.
+- Figure 4 caption: the v5.8 sentence on the regime weights shortened.
+- Section 3: "by a general audience" dropped from the Correll and Gleicher (2014) sentence, and "on catching a bus" from the Fernandes et al. (2018) sentence.
+- Section 4 (zero days to expiry): the vol-of-vol sentence reworded to "as beyond ten sigma".
+- Section 8: the Bonferroni correction is stated to run over "the three primary contrasts of H1 and H4"; the sample size is unchanged.
+- Section 5 and the Table 4 caption: the cross-references to the cross-underlying estimates point to Table 7, as printed, in place of Appendix A.
 
 ## Changes in v5.9 (13 November 2026)
 Six corrections of fact or wording against v5.8, and Figure 2 relabelled; no number, table value or caption statistic changed, and `validate.py` still passes against the unchanged `expected_numbers.json`.
